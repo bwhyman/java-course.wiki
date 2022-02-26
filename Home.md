@@ -73,7 +73,7 @@ https://www.jetbrains.com/zh/student/
 
 输入学校邮箱创建的idea账号登录，进入welcome页面
 
-![image-20210302142826048](images/home/image-20210302142826048.png)
+![image-20210302142826048](images/Home/image-20210302142826048.png)
 
 ## Maven
 
